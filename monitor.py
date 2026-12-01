@@ -13,7 +13,7 @@ app = Flask(__name__)
 
 TARGET_URL = os.getenv("TARGET_URL", "https://shopcloneroblox.store/").strip()
 WEBHOOK_URL = os.getenv("WEBHOOK_URL", "").strip()
-CHECK_INTERVAL = int(os.getenv("CHECK_INTERVAL", "120"))  # giây
+CHECK_INTERVAL = int(os.getenv("CHECK_INTERVAL", "60"))  # giây
 STATE_FILE = os.getenv("STATE_FILE", "state_snapshot.json")
 CUSTOM_TITLE = os.getenv("EMBED_TITLE", "🚀 CẬP NHẬT KHO ACC MỚI").strip()
 EMBED_COLOR = int(os.getenv("EMBED_COLOR", "0x00F5D4"), 16)  # cyan neon mặc định
