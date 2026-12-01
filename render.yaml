@@ -3,7 +3,7 @@ services:
     name: roblox-shop-stock-monitor
     runtime: python
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn monitor:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    startCommand: gunicorn monitor:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60
     envVars:
       - key: TARGET_URL
         value: https://shopcloneroblox.store/
